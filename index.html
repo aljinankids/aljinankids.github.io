@@ -1,164 +1,221 @@
-  <!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Al Jinan Kids School</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Al Jinan Kids School, Paral, Thootha, Malappuram, Kerala">
+    <title>Al Jinan Kids School</title>
 
-<style>
-body {
-    margin: 0;
-    font-family: Arial, sans-serif;
-    background: #f7fbf7;
-    color: #333;
-}
-header {
-    background: #087b55;
-    color: white;
-    text-align: center;
-    padding: 35px 15px;
-}
-header h1 {
-    font-size: 34px;
-    margin: 10px;
-}
-nav {
-    background: #075b40;
-    text-align: center;
-    padding: 14px;
-}
-nav a {
-    color: white;
-    text-decoration: none;
-    margin: 12px;
-    font-weight: bold;
-}
-.hero {
-    text-align: center;
-    padding: 65px 20px;
-    background: #e4f5e9;
-}
-.hero h2 {
-    color: #087b55;
-    font-size: 30px;
-}
-.button {
-    display: inline-block;
-    background: #087b55;
-    color: white;
-    padding: 13px 25px;
-    text-decoration: none;
-    border-radius: 6px;
-    margin-top: 15px;
-}
-section {
-    padding: 35px 20px;
-    max-width: 950px;
-    margin: auto;
-}
-h2 {
-    color: #087b55;
-    text-align: center;
-}
-.classes {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 20px;
-}
-.card {
-    background: white;
-    padding: 25px;
-    width: 200px;
-    text-align: center;
-    border-radius: 10px;
-    box-shadow: 0 2px 8px #ddd;
-}
-footer {
-    background: #075b40;
-    color: white;
-    text-align: center;
-    padding: 25px;
-}
-</style>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f7fbf7;
+            color: #333;
+            line-height: 1.5;
+        }
+
+        header {
+            background: #087b55;
+            color: white;
+            text-align: center;
+            padding: 35px 15px;
+        }
+
+        header h1 {
+            margin: 10px;
+            font-size: 34px;
+        }
+
+        nav {
+            background: #075b40;
+            text-align: center;
+            padding: 14px 8px;
+        }
+
+        nav a {
+            display: inline-block;
+            color: white;
+            text-decoration: none;
+            margin: 6px 12px;
+            font-weight: bold;
+        }
+
+        nav a:focus,
+        nav a:hover,
+        .button:focus,
+        .button:hover {
+            text-decoration: underline;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 65px 20px;
+            background: #e4f5e9;
+        }
+
+        .hero h2 {
+            color: #087b55;
+            font-size: 30px;
+        }
+
+        .button {
+            display: inline-block;
+            background: #087b55;
+            color: white;
+            padding: 13px 25px;
+            text-decoration: none;
+            border-radius: 6px;
+            margin-top: 15px;
+        }
+
+        section {
+            max-width: 950px;
+            margin: auto;
+            padding: 35px 20px;
+        }
+
+        h2 {
+            color: #087b55;
+            text-align: center;
+        }
+
+        .classes {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .card {
+            width: 200px;
+            max-width: 100%;
+            padding: 25px;
+            text-align: center;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px #ddd;
+        }
+
+        .centered {
+            text-align: center;
+        }
+
+        footer {
+            background: #075b40;
+            color: white;
+            text-align: center;
+            padding: 25px 15px;
+        }
+
+        @media (max-width: 480px) {
+            header h1 {
+                font-size: 28px;
+            }
+
+            .hero h2 {
+                font-size: 24px;
+            }
+
+            nav a {
+                margin: 6px 8px;
+            }
+
+            .card {
+                width: 100%;
+            }
+        }
+    </style>
 </head>
 
 <body>
+    <header>
+        <h1>AL JINAN KIDS SCHOOL</h1>
+        <p>Paral, Thootha, Malappuram, Kerala</p>
+        <p>Learning with Love, Growing with Confidence</p>
+    </header>
 
-<header>
-    <h1>AL JINAN KIDS SCHOOL</h1>
-    <p>Paral, Thootha, Malappuram, Kerala</p>
-    <p>Learning with Love, Growing with Confidence</p>
-</header>
+    <nav aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#classes">Classes</a>
+        <a href="#contact">Contact</a>
+    </nav>
 
-<nav>
-    <a href="#home">Home</a>
-    <a href="#about">About</a>
-    <a href="#classes">Classes</a>
-    <a href="#contact">Contact</a>
-</nav>
-
-<div class="hero" id="home">
-    <h2>Welcome to Al Jinan Kids School</h2>
-    <p>A joyful beginning to your child's educational journey.</p>
-    <p>Admissions Open | 2026–27</p>
-    <a class="button" href="https://wa.me/919747318118">
-        Enquire on WhatsApp
-    </a>
-</div>
-
-<section id="about">
-    <h2>About Our School</h2>
-    <p>
-        Al Jinan Kids School provides a caring and child-friendly
-        environment where young children can learn, explore and grow.
-        We encourage learning through activities, listening, interaction
-        and joyful experiences.
-    </p>
-</section>
-
-<section id="classes">
-    <h2>Our Classes</h2>
-    <div class="classes">
-        <div class="card">
-            <h3>LKG</h3>
-            <p>A happy beginning to learning.</p>
+    <main>
+        <div class="hero" id="home">
+            <h2>Welcome to Al Jinan Kids School</h2>
+            <p>A joyful beginning to your child's educational journey.</p>
+            <p>Admissions Open | 2026–27</p>
+            <a class="button"
+               href="https://wa.me/919747318118"
+               target="_blank"
+               rel="noopener noreferrer">
+                Enquire on WhatsApp
+            </a>
         </div>
-        <div class="card">
-            <h3>UKG</h3>
-            <p>Building confidence and skills.</p>
-        </div>
-        <div class="card">
-            <h3>Standard I</h3>
-            <p>Growing towards a bright future.</p>
-        </div>
-    </div>
-</section>
 
-<section>
-    <h2>Our Learning Approach</h2>
-    <p style="text-align:center;">
-        Montessori-inspired activities | Phonics | Learning through play |
-        Quran listening | English listening
-    </p>
-</section>
+        <section id="about">
+            <h2>About Our School</h2>
+            <p>
+                Al Jinan Kids School provides a caring and child-friendly
+                environment where young children can learn, explore and grow.
+                We encourage learning through activities, listening, interaction
+                and joyful experiences.
+            </p>
+        </section>
 
-<section id="contact">
-    <h2>Contact Us</h2>
-    <p style="text-align:center;">
-        Al Jinan Kids School<br>
-        Paral, Thootha, Malappuram, Kerala – 679357<br>
-        Email: aljinankids@gmail.com<br>
-        Mobile: 9747318118
-    </p>
-    <p style="text-align:center;">
-        <a class="button" href="tel:9747318118">Call Us</a>
-    </p>
-</section>
+        <section id="classes">
+            <h2>Our Classes</h2>
+            <div class="classes">
+                <div class="card">
+                    <h3>LKG</h3>
+                    <p>A happy beginning to learning.</p>
+                </div>
 
-<footer>
-    <p>© 2026 Al Jinan Kids School. All Rights Reserved.</p>
-</footer>
+                <div class="card">
+                    <h3>UKG</h3>
+                    <p>Building confidence and skills.</p>
+                </div>
 
+                <div class="card">
+                    <h3>Standard I</h3>
+                    <p>Growing towards a bright future.</p>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Our Learning Approach</h2>
+            <p class="centered">
+                Montessori-inspired activities | Phonics | Learning through play |
+                Quran listening | English listening
+            </p>
+        </section>
+
+        <section id="contact">
+            <h2>Contact Us</h2>
+            <p class="centered">
+                Al Jinan Kids School<br>
+                Paral, Thootha, Malappuram, Kerala – 679357<br>
+                Email:
+                <a href="mailto:aljinankids@gmail.com">aljinankids@gmail.com</a><br>
+                Mobile:
+                <a href="tel:+919747318118">+91 97473 18118</a>
+            </p>
+
+            <p class="centered">
+                <a class="button" href="tel:+919747318118">Call Us</a>
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Al Jinan Kids School. All Rights Reserved.</p>
+    </footer>
 </body>
 </html> 
